@@ -20,5 +20,7 @@
   "apk_url": "https://github.com/Abdelrahman1144/novatv/releases/download/v1.3/NovaTV-1.3.apk",
   "min_version_code": 1,
   "update_notes": "شكل جديد للقنوات والبلاير + ريموت على الشاشة",
-  "messages": {}
+  "messages": {},
+  "logo_url": "https://raw.githubusercontent.com/Abdelrahman1144/novatv/main/logo.png",
+  "splash_bg_url": "https://raw.githubusercontent.com/Abdelrahman1144/novatv/main/splash.png"
 }
