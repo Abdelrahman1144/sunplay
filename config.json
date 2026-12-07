@@ -4,6 +4,11 @@
   "announcement": "أضف قائمتك من زر +، أو اختر قائمة جاهزة من تحت.",
   "presets": [
     {
+      "name": "عربي",
+      "url": "https://iptv-org.github.io/iptv/languages/ara.m3u",
+      "logo": ""
+    },
+    {
       "name": "iptv-org",
       "url": "https://iptv-org.github.io/iptv/index.m3u",
       "logo": ""
@@ -15,11 +20,11 @@
     }
   ],
   "links": [],
-  "latest_version": "1.3",
-  "latest_version_code": 4,
-  "apk_url": "https://github.com/Abdelrahman1144/novatv/releases/download/v1.3/NovaTV-1.3.apk",
+  "latest_version": "1.4",
+  "latest_version_code": 5,
+  "apk_url": "https://github.com/Abdelrahman1144/novatv/releases/download/v1.4/NovaTV-1.4.apk",
   "min_version_code": 1,
-  "update_notes": "شكل جديد للقنوات والبلاير + ريموت على الشاشة",
+  "update_notes": "القنوات العربية الأول + زرار سيرفر خاص",
   "messages": {},
   "logo_url": "https://raw.githubusercontent.com/Abdelrahman1144/novatv/main/logo.png",
   "splash_bg_url": "https://raw.githubusercontent.com/Abdelrahman1144/novatv/main/splash.png"
