@@ -1,0 +1,24 @@
+{
+  "app_name": "نوفا TV",
+  "developer": "عبدالرحمن عبدالونيس",
+  "announcement": "أضف قائمتك من زر +، أو اختر قائمة جاهزة من تحت.",
+  "presets": [
+    {
+      "name": "iptv-org",
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
+      "logo": ""
+    },
+    {
+      "name": "Free-TV IPTV",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+      "logo": ""
+    }
+  ],
+  "links": [],
+  "latest_version": "1.2",
+  "latest_version_code": 3,
+  "apk_url": "https://github.com/Abdelrahman1144/novatv/releases/download/v1.2/NovaTV-1.2.apk",
+  "min_version_code": 1,
+  "update_notes": "تحسينات في العرض على كل مقاسات الشاشة ودعم أندرويد 9.",
+  "messages": {}
+}
