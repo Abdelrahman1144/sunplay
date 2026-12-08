@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="logo.png" width="112" alt="SunPlay">
+<img src="assets/sunplay-logo.png" width="112" alt="SunPlay">
 
 # صن بلاي · SunPlay
 
 مشغّل IPTV عربي بواجهة عربية كاملة واتجاه RTL، شغّال بالعرض على كل الشاشات.
 
 *An Arabic-first IPTV player with a full RTL interface, built for landscape screens.*
+
+<img src="assets/sunplay-logo-spin.gif" width="180" alt="SunPlay logo spinning">
 
 </div>
 
