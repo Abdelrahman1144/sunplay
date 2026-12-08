@@ -1,5 +1,5 @@
 {
-  "app_name": "نوفا TV",
+  "app_name": "صن بلاي",
   "developer": "عبدالرحمن عبدالونيس",
   "announcement": "أضف قائمتك من زر +، أو اختر قائمة جاهزة من تحت.",
   "presets": [
@@ -20,11 +20,11 @@
     }
   ],
   "links": [],
-  "latest_version": "1.4",
-  "latest_version_code": 5,
-  "apk_url": "https://github.com/Abdelrahman1144/novatv/releases/download/v1.4/NovaTV-1.4.apk",
+  "latest_version": "1.5",
+  "latest_version_code": 6,
+  "apk_url": "https://github.com/Abdelrahman1144/novatv/releases/download/v1.5/SunPlay-1.5.apk",
   "min_version_code": 1,
-  "update_notes": "القنوات العربية الأول + زرار سيرفر خاص",
+  "update_notes": "الاسم بقى صن بلاي + لوجو جديد + أنيميشن البداية",
   "messages": {},
   "logo_url": "https://raw.githubusercontent.com/Abdelrahman1144/novatv/main/logo.png",
   "splash_bg_url": "https://raw.githubusercontent.com/Abdelrahman1144/novatv/main/splash.png"
