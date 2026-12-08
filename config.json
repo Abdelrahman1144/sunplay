@@ -20,11 +20,11 @@
     }
   ],
   "links": [],
-  "latest_version": "1.5.6",
-  "latest_version_code": 12,
-  "apk_url": "https://github.com/Abdelrahman1144/novatv/releases/download/v1.5.6/SunPlay-1.5.6.apk",
+  "latest_version": "1.6.0",
+  "latest_version_code": 13,
+  "apk_url": "https://github.com/Abdelrahman1144/novatv/releases/download/v1.6.0/SunPlay-1.6.0.apk",
   "min_version_code": 1,
-  "update_notes": "فلتر التصنيف بقى تصنيفات حقيقية بالعربي / السبلاش الجديد: اللوجو في نص الدايرة وبيلف دورة كاملة والاسم تحته",
+  "update_notes": "تفعيل بكود مربوط بالجهاز ومدة الاشتراك / حماية الملف / نفس البلاي ليستات",
   "messages": {},
   "logo_url": "https://raw.githubusercontent.com/Abdelrahman1144/novatv/main/logo.png",
   "splash_bg_url": "https://raw.githubusercontent.com/Abdelrahman1144/novatv/main/splash.png",
@@ -35,5 +35,7 @@
   "splash_logo_y_percent": 31,
   "splash_logo_size_percent": 42,
   "splash_rotate_ms": -1,
-  "splash_show_name": true
+  "splash_show_name": true,
+  "support_phone": "+201029045206",
+  "license_manifest_url": "https://raw.githubusercontent.com/Abdelrahman1144/novatv/main/license.json"
 }
