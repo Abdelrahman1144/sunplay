@@ -37,5 +37,6 @@
   "splash_rotate_ms": -1,
   "splash_show_name": true,
   "support_phone": "+201029045206",
-  "license_manifest_url": "https://raw.githubusercontent.com/Abdelrahman1144/novatv/main/license.json"
+  "license_manifest_url": "https://raw.githubusercontent.com/Abdelrahman1144/novatv/main/license.json",
+  "activation_report_url": "https://script.google.com/macros/s/AKfycby1H3hwMN6HIXZmCSWBCPKcHhwxbV0egWRdTg3cTmXtMaXTdWr9BCARdqWAfauDiL3Dqg/exec"
 }
